@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>स्वतंत्रता दिवस की शुभकामनाएँ</title>
+    <style>
+        /* --- गूगल फ़ॉन्ट्स --- */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&family=Baloo+2:wght@800&display=swap');
+
+        /* --- बेसिक स्टाइलिंग और प्रोफेशनल डार्क थीम --- */
+        body {
+            font-family: 'Poppins', sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 40px 20px;
+            background-color: #0c0c24; /* गहरा नेवी ब्लू बैकग्राउंड */
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+
+        /* --- मुख्य कंटेनर और चमकता हुआ तिरंगा बॉर्डर --- */
+        .container {
+            background-color: #ffffff;
+            padding: 30px 35px;
+            border-radius: 20px;
+            box-shadow: 0 10px 60px rgba(0, 0, 0, 0.3);
+            max-width: 500px;
+            width: 100%;
+            position: relative;
+            z-index: 1;
+            border: 5px solid transparent;
+            background-clip: padding-box;
+            border-image: linear-gradient(45deg, #FF9933, #FFFFFF, #138808) 1;
+        }
+
+        /* --- विज्ञापन बैनर के लिए कंटेनर --- */
+        .advertisement-banner {
+            margin: 20px auto; /* ऊपर-नीचे मार्जिन और सेंटर में */
+            width: 468px;
+            height: 60px;
+            max-width: 100%; /* यह मोबाइल पर विज्ञापन को सही आकार में रखेगा */
+            overflow: hidden; /* सुरक्षा के लिए */
+        }
+
+        #from-sender {
+            font-size: 1.3em;
+            color: #004AAD;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-family: 'Baloo 2', cursive;
+            font-size: clamp(2.8rem, 11vw, 3.8rem);
+            font-weight: 800;
+            margin-bottom: 20px;
+            background: linear-gradient(90deg, #FF671F, #046A38);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+        }
+        
+        .wishes-gif {
+            max-width: 100%;
+            border-radius: 15px;
+            margin-top: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .input-area { margin-top: 25px; }
+        .input-area p { font-weight: 600; color: #333; margin-bottom: 10px; }
+
+        #name-input {
+            padding: 14px 18px;
+            width: calc(100% - 40px);
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            font-size: 1em;
+            font-weight: 500;
+            margin-bottom: 15px;
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+        #name-input:focus {
+            border-color: #FF671F;
+            outline: none;
+            box-shadow: 0 0 10px rgba(255, 103, 31, 0.3);
+        }
+
+        #share-btn {
+            padding: 15px 30px;
+            font-size: 1.2em;
+            font-weight: 700;
+            color: #fff;
+            background: linear-gradient(45deg, #FF671F, #138808);
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            width: 100%;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+        #share-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+        }
+        
+        #fallback-sharing {
+            margin-top: 20px;
+            display: none;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .fallback-btn {
+            display: block; text-decoration: none; padding: 12px 20px;
+            border-radius: 10px; font-weight: 600; color: #fff;
+            transition: transform 0.2s;
+        }
+        .fallback-btn:hover { transform: scale(1.05); }
+        #copy-btn { background-color: #007bff; }
+        #whatsapp-btn { background-color: #25D366; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- ===== सबसे ऊपर वाला विज्ञापन ===== -->
+        <div class="advertisement-banner">
+            <script type="text/javascript">
+                atOptions = {
+                    'key' : '48598d54e2db52a1ac7602054630f3f1',
+                    'format' : 'iframe',
+                    'height' : 60,
+                    'width' : 468,
+                    'params' : {}
+                };
+            </script>
+            <script type="text/javascript" src="//www.highperformanceformat.com/48598d54e2db52a1ac7602054630f3f1/invoke.js"></script>
+        </div>
+        <!-- ===== विज्ञापन का अंत ===== -->
+
+        <div id="from-sender"></div>
+
+        <h1>Happy Independence Day</h1>
+
+        <img src="Independence-Day-Wishes-2023.gif" alt="Independence Day Wishes" class="wishes-gif">
+
+        <div class="input-area" id="input-container">
+            <p><strong>यहाँ अपना नाम लिखें और शुभकामनाएँ शेयर करें:</strong></p>
+            <input type="text" id="name-input" placeholder="अपना नाम दर्ज करें...">
+            <button id="share-btn" onclick="shareWish()">🚀 शेयर करें</button>
+        </div>
+        
+        <div id="fallback-sharing">
+            <p><strong>शेयर करने के लिए नीचे दिए गए बटन का उपयोग करें:</strong></p>
+            <button id="copy-btn" class="fallback-btn">🔗 लिंक कॉपी करें</button>
+            <a id="whatsapp-btn" class="fallback-btn" href="#" target="_blank">🟢 WhatsApp पर भेजें</a>
+        </div>
+        
+        <!-- ===== सबसे नीचे वाला विज्ञापन ===== -->
+        <div class="advertisement-banner">
+            <script type="text/javascript">
+                atOptions = {
+                    'key' : '48598d54e2db52a1ac7602054630f3f1',
+                    'format' : 'iframe',
+                    'height' : 60,
+                    'width' : 468,
+                    'params' : {}
+                };
+            </script>
+            <script type="text/javascript" src="//www.highperformanceformat.com/48598d54e2db52a1ac7602054630f3f1/invoke.js"></script>
+        </div>
+        <!-- ===== विज्ञापन का अंत ===== -->
+
+    </div>
+
+    <script>
+        window.onload = function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const senderName = urlParams.get('from');
+            if (senderName) {
+                document.getElementById('from-sender').textContent = `आपको ${decodeURIComponent(senderName)} की तरफ से शुभकामनाएँ!`;
+            }
+        };
+
+        async function shareWish() {
+            const nameInput = document.getElementById('name-input');
+            const name = nameInput.value.trim();
+
+            if (name === "") {
+                alert("कृपया अपना नाम दर्ज करें!");
+                return;
+            }
+
+            const baseUrl = window.location.origin + window.location.pathname;
+            const newUrl = `${baseUrl}?from=${encodeURIComponent(name)}`;
+            const shareText = `${name} आपको स्वतंत्रता दिवस की हार्दिक शुभकामनाएँ भेज रहे हैं! 🇮🇳`;
+            
+            if (navigator.share) {
+                try {
+                    await navigator.share({
+                        title: 'स्वतंत्रता दिवस की शुभकामनाएँ!',
+                        text: shareText,
+                        url: newUrl,
+                    });
+                } catch (err) {
+                    console.log("शेयर रद्द किया गया।");
+                }
+            } else {
+                document.getElementById('input-container').style.display = 'none';
+                
+                const fallbackDiv = document.getElementById('fallback-sharing');
+                const copyBtn = document.getElementById('copy-btn');
+                const whatsappBtn = document.getElementById('whatsapp-btn');
+                
+                whatsappBtn.href = `https://api.whatsapp.com/send?text=${encodeURIComponent(shareText + ' ' + newUrl)}`;
+                
+                copyBtn.onclick = function() {
+                    navigator.clipboard.writeText(newUrl).then(() => {
+                        copyBtn.textContent = 'कॉपी हो गया!';
+                        setTimeout(() => { copyBtn.textContent = '🔗 लिंक कॉपी करें'; }, 2000);
+                    });
+                };
+
+                fallbackDiv.style.display = 'flex';
+            }
+        }
+    </script>
+
+</body>
+</html>
